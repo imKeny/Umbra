@@ -10,7 +10,7 @@ import json
 import urllib.error
 import urllib.request
 
-REPO = "imKeny/umbra"
+REPO = "imKeny/Umbra"
 API_LATEST = "https://api.github.com/repos/{0}/releases/latest".format(REPO)
 RELEASES_URL = "https://github.com/{0}/releases".format(REPO)
 USER_AGENT = "umbra-light"

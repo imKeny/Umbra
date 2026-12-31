@@ -27,7 +27,7 @@ from proxy import start_proxy
 from responses import prepare_responses
 
 # Version de cette build légère (incrémenter à chaque correction).
-LIGHT_VERSION = "6"
+LIGHT_VERSION = "1.0"
 
 # ---- Palette FOG PANEL (sombre + accents rouges) ----
 BG        = "#0d0f14"

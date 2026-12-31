@@ -1,5 +1,7 @@
 # Umbra — Dead by Daylight
 
+![Umbra](capture.png)
+
 Umbra débloque **tout le contenu** de Dead by Daylight via un simple **proxy local**.
 Aucune injection, aucun pilote, aucun mod de mémoire : le jeu reste intact.
 
